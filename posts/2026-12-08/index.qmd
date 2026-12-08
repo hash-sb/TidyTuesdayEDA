@@ -1,0 +1,27 @@
+---
+title: Shelter lifesaving by state in 2025
+date: '2026-12-08'
+description: 'Shelter Lifesaving by State: How Close Is Each State to No-Kill?'
+image: https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2026/2026-12-08/shelter_gap.png
+image-alt: |
+  The ten states with the largest shelter lifesaving gaps in 2025. Texas leads with 78,800 additional dogs and cats to save, followed by California with 54,400 and North Carolina with 36,900.
+---
+
+```{r}
+#| include: false
+source("R/tt_helpers.R")
+```
+
+How many more dogs and cats would shelters in each state need to save for every shelter to reach a 90% save rate? Best Friends Animal Society calls this count the no-kill gap. Compare each state's share of the national gap, or explore how states with similar ranks can differ in the number of animals involved.
+
+Moe Kahok (Wagopedia) compiled these 2025 state rankings from Best Friends Animal Society releases. The [source dataset](https://doi.org/10.5281/zenodo.24297214) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This edition shortens column names and represents published bounds with explicit flags. Statewide save rates are available only for some states.
+
+
+**Data source:** [Shelter Lifesaving by State, 2025](https://doi.org/10.5281/zenodo.24297214)  
+**Original article:** [Shelter Lifesaving by State: How Close Is Each State to No-Kill?](https://wagopedia.com/research/shelter-lifesaving-by-state/)  
+**Curated by:** Moe Kahok (Wagopedia) and Saikushal185  
+
+```{r}
+#| output: asis
+tt_dataset_section("2026-12-08", "shelter_lifesaving", "Shelter Lifesaving")
+```
